@@ -565,35 +565,35 @@ Date:   Sat Jul 13 20:23:35 2019 +0930
 
     add missing hyperram component to megaphoner1 target
 
-commit a02268a71de115aca2b5406cc7fb570396fa0df3
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Jul 12 17:04:48 2019 +0930
+**commit a02268a71de115aca2b5406cc7fb570396fa0df3**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Jul 12 17:04:48 2019 +0930**
 
-    add missing hyperram signals for megaphonee target
+    **add missing hyperram signals for megaphonee target**
 
-commit af77838db1a887902e86135cd0231d4473b100f8
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Jul 12 16:24:22 2019 +0930
+**commit af77838db1a887902e86135cd0231d4473b100f8**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Jul 12 16:24:22 2019 +0930**
 
-    add reset line to hyperram interface in megaphone r1 target
+    **add reset line to hyperram interface in megaphone r1 target**
 
-commit 7f6a0a1227678bec68c429b5d72f703dd1179c4d
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Jul 12 15:50:51 2019 +0930
+**commit 7f6a0a1227678bec68c429b5d72f703dd1179c4d**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Jul 12 15:50:51 2019 +0930**
 
-    and lack of CS1 for hyperram...
+    **and lack of CS1 for hyperram...**
 
-commit 99e30686d65a64aa785c08f6407a584984cb6b99
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Jul 12 15:49:17 2019 +0930
+**commit 99e30686d65a64aa785c08f6407a584984cb6b99**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Jul 12 15:49:17 2019 +0930**
 
-    fix hyperram lack of negative clock
+    **fix hyperram lack of negative clock**
 
-commit 6913ebee6b50e8b7b510c3531be2da413169a46f
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Jul 12 15:46:12 2019 +0930
+**commit 6913ebee6b50e8b7b510c3531be2da413169a46f**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Jul 12 15:46:12 2019 +0930**
 
-    plumb signals to modem 1 (nearest edge of PCB) for megaphone r1
+    **plumb signals to modem 1 (nearest edge of PCB) for megaphone r1**
 
 commit fe9d917ab0ac0fd8d33ad91684c5413e59d528dc
 Author: Paul Gardner-Stephen <paul@servalproject.org>
