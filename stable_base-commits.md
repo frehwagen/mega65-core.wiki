@@ -1,8 +1,8 @@
-commit d0f70b61616365fe33edbf826361281e37c904f2****
-Author: Paul Gardner-Stephen <paul@servalproject.org>****
+commit d0f70b61616365fe33edbf826361281e37c904f2
+Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Oct 18 09:54:44 2019 -0700****
 
-    ****fix more errors and clean out some deprecated signals****
+    fix more errors and clean out some deprecated signals
 
 commit b0ab2a39563025eb2c623eb2dbc6058120e6caf7
 Author: Paul Gardner-Stephen <paul@servalproject.org>
