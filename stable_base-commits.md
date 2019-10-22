@@ -1,8 +1,8 @@
-commit d0f70b61616365fe33edbf826361281e37c904f2
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Oct 18 09:54:44 2019 -0700
+commit d0f70b61616365fe33edbf826361281e37c904f2****
+Author: Paul Gardner-Stephen <paul@servalproject.org>****
+Date:   Fri Oct 18 09:54:44 2019 -0700****
 
-    fix more errors and clean out some deprecated signals
+    ****fix more errors and clean out some deprecated signals****
 
 commit b0ab2a39563025eb2c623eb2dbc6058120e6caf7
 Author: Paul Gardner-Stephen <paul@servalproject.org>
@@ -379,11 +379,11 @@ Date:   Fri Sep 20 20:21:07 2019 +0930
 
     try to fix n4ddr board keyboard problem
 
-commit 301bf74d6d5be17f426cebcba0422d6baee3e4ed
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Sep 20 16:16:41 2019 +0930
+**commit 301bf74d6d5be17f426cebcba0422d6baee3e4ed**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Sep 20 16:16:41 2019 +0930**
 
-    fix some synthesis errors for n4ddr target
+    **fix some synthesis errors for n4ddr target**
 
 commit 232afe2700bcbef04e4dd5a2e1e473806bc6d495
 Author: Paul Gardner-Stephen <paul@servalproject.org>
@@ -517,17 +517,17 @@ Date:   Fri Aug 16 06:42:41 2019 +0930
 
     remove duplicated initialisation
 
-commit ba578f2ff430c68fc792305ffcca68d63850b058
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Aug 2 06:19:22 2019 +0930
+**commit ba578f2ff430c68fc792305ffcca68d63850b058**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Aug 2 06:19:22 2019 +0930**
 
-    add missing generic values for target selection
+    **add missing generic values for target selection**
 
-commit 6bf8f09d291e8d685b6d5d282ff6db4344a8bac3
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Aug 2 05:18:07 2019 +0930
+**commit 6bf8f09d291e8d685b6d5d282ff6db4344a8bac3**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Aug 2 05:18:07 2019 +0930**
 
-    add missing enum definition for more targets.
+    **add missing enum definition for more targets.**
 
 commit 4f596f96e9b06a66805d42efba29d3a0990e5e78
 Author: Paul Gardner-Stephen <paul@servalproject.org>
@@ -535,17 +535,17 @@ Date:   Thu Aug 1 07:31:25 2019 +0930
 
     Fix issues #94 and #95
 
-commit 9869fea227c89380d4789de8ec7e4b1ce729665d
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Wed Jul 31 09:13:10 2019 +0930
+**commit 9869fea227c89380d4789de8ec7e4b1ce729665d**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Wed Jul 31 09:13:10 2019 +0930**
 
-    include module for target enum
+    **include module for target enum**
 
-commit bd0829e558daf51d707bf9f23c0f9e8b61db47af
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Sat Jul 13 21:08:39 2019 +0930
+**commit bd0829e558daf51d707bf9f23c0f9e8b61db47af**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Sat Jul 13 21:08:39 2019 +0930**
 
-    make M65 target required for machine.vhdl. set target in M65R1 and megaphone r1 targets
+    **make M65 target required for machine.vhdl. set target in M65R1 and megaphone r1 targets**
 
 commit ce3f37378f5a4ee628961e89e95e8a9bc73941ba
 Author: Paul Gardner-Stephen <paul@servalproject.org>
