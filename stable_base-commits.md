@@ -508,67 +508,67 @@ Date:   Sat Sep 21 23:55:24 2019 +0930
 
     move HSYNC pulses to end of raster lines
 
-commit f5ca67264b5730e5c3bf398cbf509e43dbe8f28d
+[stable] commit f5ca67264b5730e5c3bf398cbf509e43dbe8f28d
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Sep 21 22:29:23 2019 +0930
 
     fix typo with fast key.
 
-commit 22b50191327e6351e2ec73e23e6ebb27f9766ceb
+[stable] commit 22b50191327e6351e2ec73e23e6ebb27f9766ceb
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Sep 21 22:09:49 2019 +0930
 
     implement holding CAPS LOCK down to momentarily force CPU to 40MHz
 
-commit 490054f886bd6b523019956c302db098366413dc
+[stable] commit 490054f886bd6b523019956c302db098366413dc
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Sep 21 21:43:53 2019 +0930
 
     use new ethernet buffer handling logic
 
-commit 691cc97fd4bb00bd80cb7d8cb29a1150b77082cc
+[stable] commit 691cc97fd4bb00bd80cb7d8cb29a1150b77082cc
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Sep 21 21:43:22 2019 +0930
 
     move internal 1541 drive emulation memory mapping so that it doesn't clash with ethernet buffer
 
-commit 99a507b5afe2171bf52348abe782dced4bdbbff1
+[stable] commit 99a507b5afe2171bf52348abe782dced4bdbbff1
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Sep 21 21:07:26 2019 +0930
 
     fix ethertest to support new buffer flip logic
 
-commit 6be099f883aaea3a3800a507a7762d2bb5059d96
+[stable] commit 6be099f883aaea3a3800a507a7762d2bb5059d96
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 23:36:59 2019 +0930
 
     provide bit to indicate when ethernet RX buffers need rotating
 
-commit 52eedcaf8e67f90090e40e2cb0b9969e8c16950e
+[stable] commit 52eedcaf8e67f90090e40e2cb0b9969e8c16950e
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 22:19:25 2019 +0930
 
     add test program for ethernet MDIO interface
 
-commit d1f1ed899d194045adbc7af26fe53cf0a9a70a35
+[stable] commit d1f1ed899d194045adbc7af26fe53cf0a9a70a35
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 22:08:02 2019 +0930
 
     try to fix stuck eth_mdio line
 
-commit 2189635fece9a0437175edb922c4381066c10268
+[stable] commit 2189635fece9a0437175edb922c4381066c10268
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 21:36:41 2019 +0930
 
     fix ethernet clock for N4DDR target (40->50MHz)
 
-commit 7e591b60228224cbab7aea03fab84037dc3e7c75
+[stable] commit 7e591b60228224cbab7aea03fab84037dc3e7c75
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 21:20:26 2019 +0930
 
     revert incorrect fix for N4DDR keyboard input
 
-commit 5496a0b21bc34336ecce579cb470a857088b17f7
+[stable] commit 5496a0b21bc34336ecce579cb470a857088b17f7
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 20:21:07 2019 +0930
 
