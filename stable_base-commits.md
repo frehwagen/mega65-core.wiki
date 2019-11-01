@@ -557,11 +557,11 @@ Date:   Sat Jul 13 21:08:31 2019 +0930
 
     a little more work on GIF parser
 
-commit a8a9116a83500841be3ab6417d5c3a6bd82eed46
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Sat Jul 13 20:25:03 2019 +0930
+**commit a8a9116a83500841be3ab6417d5c3a6bd82eed46**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Sat Jul 13 20:25:03 2019 +0930**
 
-    fix hyper_xface reference
+    **fix hyper_xface reference**
 
 commit d40f71f4feb9d9e6d352a1c00d807ff0a9c1f805
 Author: Paul Gardner-Stephen <paul@servalproject.org>
