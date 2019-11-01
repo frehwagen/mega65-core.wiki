@@ -1,85 +1,85 @@
 Commits that have been picked into stable base are marked **bold**:
 
 ***
-commit bd8b17cb77061be505f849bd92fef3983c3a9694
+[SIDFIXINGS] commit bd8b17cb77061be505f849bd92fef3983c3a9694
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Wed Oct 30 20:12:51 2019 +1030
 
     add missing sid_coeffs_mux file to nexys4ddr-widget target
 
-commit e98d6c4f25fceb14ba8bf7dd20c177f98b4bffcf
+[SIDFIXINGS] commit e98d6c4f25fceb14ba8bf7dd20c177f98b4bffcf
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Oct 29 18:42:56 2019 +1030
 
     fix more errors with shared SID coeff table
 
-commit 2802af1a3d909c1859d713ea71808b027299568f
+[SIDFIXINGS] commit 2802af1a3d909c1859d713ea71808b027299568f
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Oct 29 18:38:46 2019 +1030
 
     case needs end case, not end if
 
-commit 4809a36e477f7e7e104b555bf4e84758c6d00163
+[SIDFIXINGS] commit 4809a36e477f7e7e104b555bf4e84758c6d00163
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Oct 29 18:35:16 2019 +1030
 
     add missing end if
 
-commit 2273162e9cd1000873f8084b9c27a76a2e1875ae
+[SIDFIXINGS] commit 2273162e9cd1000873f8084b9c27a76a2e1875ae
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 28 21:55:51 2019 +1030
 
     remove duplicate port map (
 
-commit fd9f7d26cba8a2d2227197864aa546d6ddb28f36
+[SIDFIXINGS] commit fd9f7d26cba8a2d2227197864aa546d6ddb28f36
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 28 21:54:30 2019 +1030
 
     fix more errors
 
-commit 3aee7a136dc87ac40b17be97c02319acafe2a734
+[SIDFIXINGS] commit 3aee7a136dc87ac40b17be97c02319acafe2a734
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 28 21:50:52 2019 +1030
 
     fix more errors
 
-commit 9de02b9a59d86aa70bfff5c63ecf2b2ce27f7f99
+[SIDFIXINGS] commit 9de02b9a59d86aa70bfff5c63ecf2b2ce27f7f99
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 28 21:29:33 2019 +1030
 
     fix missing end entity
 
-commit b3b58166892f3c0b613517c1e3564adb0e09d531
+[SIDFIXINGS] commit b3b58166892f3c0b613517c1e3564adb0e09d531
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 28 21:25:30 2019 +1030
 
     add missing end entity
 
-commit e485d0f1edf86fec68436b9cfc782ec0ef7bbee4
+[SIDFIXINGS] commit e485d0f1edf86fec68436b9cfc782ec0ef7bbee4
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 28 21:19:20 2019 +1030
 
     add missing source file
 
-commit eb2670c8fef46b45d3404b1fe913ab76fad40b0c
+[SIDFIXINGS] commit eb2670c8fef46b45d3404b1fe913ab76fad40b0c
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 28 21:18:06 2019 +1030
 
     share SID coefficient table among all SID instances.
 
-commit 70f339747116953edf9957684fdf519804248565
+[SIDFIXINGS] commit 70f339747116953edf9957684fdf519804248565
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Oct 26 10:49:22 2019 +1030
 
     go back to 2 sids, due to lack of BRAMs
 
-commit a67e9f8e7bc4306012aabf929f9ddbb9e337762b
+[SIDFIXINGS] commit a67e9f8e7bc4306012aabf929f9ddbb9e337762b
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Oct 26 06:14:05 2019 +1030
 
     disable 4th SID to free up a BRAM
 
-commit 119d0cf8628d754817e5d745f1745e30fbcbb9ba
+[SIDFIXINGS] commit 119d0cf8628d754817e5d745f1745e30fbcbb9ba
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Oct 26 05:51:39 2019 +1030
 
@@ -91,7 +91,7 @@ Date:   Sat Oct 26 05:48:07 2019 +1030
 
     fix bug in IO mode 2 key gating logic
 
-commit c756398a8e14c3c480eadba9421f9f8caf61330e
+[SIDFIXINGS] commit c756398a8e14c3c480eadba9421f9f8caf61330e
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Oct 26 05:22:44 2019 +1030
 
@@ -109,7 +109,7 @@ Date:   Sat Oct 26 05:15:11 2019 +1030
 
     update VIC-IV auto-documentation lines
 
-commit b297f9c01157dc7b7eb79ff20a4b6471a6e909b7
+[SIDFIXINGS] commit b297f9c01157dc7b7eb79ff20a4b6471a6e909b7
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Oct 26 05:14:49 2019 +1030
 
