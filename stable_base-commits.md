@@ -1,6 +1,66 @@
 Commits that have been picked into stable base are marked **bold**:
 
 ***
+commit e1a95777056f9a06b8887441b9adc1780dc76b38
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Fri Nov 1 21:45:51 2019 +1030
+
+    fix simulation under ghdl
+
+commit 36cd88c698e8c7dcb7d2bc1781825d7ff3143dc7
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Fri Nov 1 21:06:28 2019 +1030
+
+    debug lack of video output
+
+[BREAKPOINT] commit 1843bf2847abd3e0ed31f9c8441d49713582f407
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Fri Nov 1 21:06:19 2019 +1030
+
+    more work on porting new monitor to vhdl
+
+[BREAKPOINT] commit 2a3c1b17ad0310526a4166e20e4b7ff2ef13b0ed
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Thu Oct 31 21:16:47 2019 +1030
+
+    convert more verilog to vhdl
+
+[BREAKPOINT] commit 123fee1a2bbaa3a92130c37212642f353f6b46cf
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Thu Oct 31 20:56:25 2019 +1030
+
+    begin converting new monitor to VHDL for easiler simulation
+
+commit 9af497fc3e6fcaa3a4bfd738dacaec900dffa712
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Thu Oct 31 20:56:04 2019 +1030
+
+    rename read and write signals to vhdl-safe names
+
+[BREAKPOINT] commit 913f12a85eb9e185961c6c5eaf5d632b48cf7abf
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Thu Oct 31 20:03:29 2019 +1030
+
+    try to disable broken hardware breakpoints
+
+[BREAKPOINT] commit 666e4679e7e4182acccc13a413fd23da96dd9bce
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Thu Oct 31 16:27:35 2019 +1030
+
+    breakpoint trigger off by default on start-up
+
+[BREAKPOINT] commit 14312e76d991cbee78082fbf31379fa58d1b4fd1
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Wed Oct 30 22:19:25 2019 +1030
+
+    fix possible problem in hardware breakpoint control
+
+[BREAKPOINT] commit 0d994d40f267402e52ab2bd0a37457e72b431a3e
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Wed Oct 30 21:29:31 2019 +1030
+
+    try to fix CPU hardware breakpoints
+
 [SIDFIXINGS] commit bd8b17cb77061be505f849bd92fef3983c3a9694
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Wed Oct 30 20:12:51 2019 +1030
