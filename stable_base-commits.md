@@ -1,13 +1,13 @@
 Commits that have been picked into stable base are marked **bold**:
 
 ***
-commit e1a95777056f9a06b8887441b9adc1780dc76b38
+[BREAKPOINT] commit e1a95777056f9a06b8887441b9adc1780dc76b38
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Nov 1 21:45:51 2019 +1030
 
     fix simulation under ghdl
 
-commit 36cd88c698e8c7dcb7d2bc1781825d7ff3143dc7
+[HDMI] commit 36cd88c698e8c7dcb7d2bc1781825d7ff3143dc7
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Nov 1 21:06:28 2019 +1030
 
@@ -31,7 +31,7 @@ Date:   Thu Oct 31 20:56:25 2019 +1030
 
     begin converting new monitor to VHDL for easiler simulation
 
-commit 9af497fc3e6fcaa3a4bfd738dacaec900dffa712
+[BREAKPOINT] commit 9af497fc3e6fcaa3a4bfd738dacaec900dffa712
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Oct 31 20:56:04 2019 +1030
 
