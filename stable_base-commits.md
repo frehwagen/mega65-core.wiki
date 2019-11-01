@@ -85,7 +85,7 @@ Date:   Sat Oct 26 05:51:39 2019 +1030
 
     fix combining SID pairs
 
-commit 2c92d9c09ccce48172cca4ca5fa64660de2f14c3
+[stable] commit 2c92d9c09ccce48172cca4ca5fa64660de2f14c3
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Oct 26 05:48:07 2019 +1030
 
@@ -97,13 +97,13 @@ Date:   Sat Oct 26 05:22:44 2019 +1030
 
     fix silly typo
 
-commit 9ca06618413772ee202538684d2946eda2b6f055
+[stable] commit 9ca06618413772ee202538684d2946eda2b6f055
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Oct 26 05:15:33 2019 +1030
 
     update iomap.txt
 
-commit 466675e19809bbd580c7d12be0a060e1d9a30b47
+[stable] commit 466675e19809bbd580c7d12be0a060e1d9a30b47
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Oct 26 05:15:11 2019 +1030
 
@@ -115,19 +115,19 @@ Date:   Sat Oct 26 05:14:49 2019 +1030
 
     try implenting 4SID in response to request from Camelot
 
-commit 2f533630b7fc624bab45f4f33a43ac0b5f328db9
+[stable] commit 2f533630b7fc624bab45f4f33a43ac0b5f328db9
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 16:05:30 2019 -0700
 
     use unused fourth IO mode to make it easier to map the ethernet frame buffer
 
-commit 7c295cd2ce00e93aa3743adcc27431a3c5976053
+[stable] commit 7c295cd2ce00e93aa3743adcc27431a3c5976053
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 15:42:30 2019 -0700
 
     fix two ethernet documentation lines
 
-commit b2e2e2ae00d79fabb09d439bb3393f51b96f7a3f
+[stable] commit b2e2e2ae00d79fabb09d439bb3393f51b96f7a3f
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 15:29:29 2019 -0700
 
@@ -169,13 +169,13 @@ Date:   Mon Oct 21 12:16:10 2019 -0700
 
     plumb new CPU breakpoint halt request line into the uart monitor
 
-commit 95459a19e611d24e01b02427b2950c11cd28ddca
+[stable] commit 95459a19e611d24e01b02427b2950c11cd28ddca
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 12:15:58 2019 -0700
 
     why does this keep changing?
 
-commit fa472b615ca0128af194e8e3f4ebc0dcb4e9d6a2
+[stable] commit fa472b615ca0128af194e8e3f4ebc0dcb4e9d6a2
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 12:09:07 2019 -0700
 
@@ -187,7 +187,7 @@ Date:   Mon Oct 21 12:07:56 2019 -0700
 
     begin implementing new CPU breakpoint mechanism.
 
-commit 1ce15bd7f8dbde9a4c73516892f1628c41aebb91
+[stable] commit 1ce15bd7f8dbde9a4c73516892f1628c41aebb91
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 08:01:35 2019 -0700
 
