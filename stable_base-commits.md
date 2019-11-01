@@ -133,37 +133,37 @@ Date:   Mon Oct 21 15:29:29 2019 -0700
 
     complete documentation of ethernet command resigter magic values
 
-commit 7f9a49cb1d96b8a9efdaf65cdce6d0ba246d4893
+[BREAKPOINT] commit 7f9a49cb1d96b8a9efdaf65cdce6d0ba246d4893
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 13:00:35 2019 -0700
 
     try to fix multiple driver problem
 
-commit 9d6640a5b552d39a86f27a97cad01fa022173a8f
+[BREAKPOINT] commit 9d6640a5b552d39a86f27a97cad01fa022173a8f
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 12:31:52 2019 -0700
 
     add missing definition for request_monitor_halt for uart_monitor wrapper
 
-commit 6414029b6a2b2be7e637cd1454dc068441161e97
+[BREAKPOINT] commit 6414029b6a2b2be7e637cd1454dc068441161e97
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 12:29:28 2019 -0700
 
     fix more type casts
 
-commit 631053487c54ade06b7142da3c7eaeb22f286482
+[BREAKPOINT] commit 631053487c54ade06b7142da3c7eaeb22f286482
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 12:27:18 2019 -0700
 
     use correct type casts
 
-commit 3362670b5fe148534e7889bb8aa289f0ba2231da
+[BREAKPOINT] commit 3362670b5fe148534e7889bb8aa289f0ba2231da
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 12:23:26 2019 -0700
 
     (hopefully) make CPU instigated breakpoints work
 
-commit 38b6927a8cf15b77e5d34e6a84f1e2494023ffd9
+[BREAKPOINT] commit 38b6927a8cf15b77e5d34e6a84f1e2494023ffd9
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 12:16:10 2019 -0700
 
@@ -181,7 +181,7 @@ Date:   Mon Oct 21 12:09:07 2019 -0700
 
     begin reworking auto-documentation of ethernet commands
 
-commit cb458cd8713798a0b0ee444e1c721b6c539c5e46
+[BREAKPOINT] commit cb458cd8713798a0b0ee444e1c721b6c539c5e46
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 21 12:07:56 2019 -0700
 
@@ -217,7 +217,7 @@ Date:   Fri Oct 18 09:25:52 2019 -0700
 
     begin implementing fall-back VGA-compatible(ish) mode
 
-commit 41d33a862d90de57b971f43544e048d6913865fb
+[FLOPPY2] commit 41d33a862d90de57b971f43544e048d6913865fb
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Oct 17 09:08:58 2019 +1030
 
