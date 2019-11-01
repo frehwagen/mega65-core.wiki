@@ -658,49 +658,49 @@ Date:   Mon Sep 16 11:42:23 2019 +0930
 
     work on MEGAphone r2, including power down control
 
-commit 0e9929b52b4bcc34e2f3f1d6b00582e076f35b54
+[stable] commit 0e9929b52b4bcc34e2f3f1d6b00582e076f35b54
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Sep 12 22:14:58 2019 +0930
 
     fix error in supported hardware list
 
-commit 4778dfa8583df1ef9c56a70202455051572d8927
+[stable] commit 4778dfa8583df1ef9c56a70202455051572d8927
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Sep 12 10:13:57 2019 +0930
 
     update supported hardware
 
-commit 7408d734352ca68d62ef901f7e17bd33808834b8
+[stable] commit 7408d734352ca68d62ef901f7e17bd33808834b8
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Sep 10 11:01:59 2019 +0930
 
     fix documentation of SPL
 
-commit 1565e355e5ee0914b83885aebb47d6ac4d1521d2
+[stable] commit 1565e355e5ee0914b83885aebb47d6ac4d1521d2
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 9 19:59:20 2019 +0930
 
     try to fix buffered UART RX buffer empty flag handling
 
-commit 94a61c40668ea5c7ad659a6d4fd2eeed4659a855
+[stable] commit 94a61c40668ea5c7ad659a6d4fd2eeed4659a855
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 9 12:17:04 2019 +0930
 
     remove debug output
 
-commit 372b9334b49193c304a801fb106b897e454f5fd6
+[stable] commit 372b9334b49193c304a801fb106b897e454f5fd6
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 9 12:15:29 2019 +0930
 
     add test program for pulseoximeter on buffered uart
 
-commit 85449bfc9b50e9b8922e496855e237914a0f5f94
+[stable] commit 85449bfc9b50e9b8922e496855e237914a0f5f94
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Sep 5 07:07:42 2019 +0930
 
     Make 32-bit ADC and SBC use C flag. Issue #96
 
-commit 9159db49a02d8551b1b8aac76b57e9fb2efc05d5
+[stable] commit 9159db49a02d8551b1b8aac76b57e9fb2efc05d5
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Aug 27 20:39:50 2019 +0200
 
