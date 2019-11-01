@@ -706,7 +706,7 @@ Date:   Tue Aug 27 20:39:50 2019 +0200
 
     try reducing bit stream load rate from 66 to 33 for Nexys4DDR+widget board
 
-commit 1fda5a822bcddb692bbdd2892b8ecada882ec3e5
+[stable] commit 1fda5a822bcddb692bbdd2892b8ecada882ec3e5
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Aug 16 06:42:41 2019 +0930
 
@@ -724,7 +724,7 @@ Date:   Fri Aug 16 06:42:41 2019 +0930
 
     **add missing enum definition for more targets.**
 
-commit 4f596f96e9b06a66805d42efba29d3a0990e5e78
+[stable] commit 4f596f96e9b06a66805d42efba29d3a0990e5e78
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Aug 1 07:31:25 2019 +0930
 
@@ -880,7 +880,7 @@ Date:   Thu Jul 11 11:27:05 2019 +0930
 
     allow more time with reset low on cart port.
 
-commit 5f25f3acabee9e38a4d8e02a340bd8e83df0121d
+[stable] commit 5f25f3acabee9e38a4d8e02a340bd8e83df0121d
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 11:26:31 2019 +0930
 
