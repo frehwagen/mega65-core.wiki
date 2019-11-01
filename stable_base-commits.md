@@ -259,13 +259,13 @@ Date:   Mon Oct 14 21:00:19 2019 +1030
 
     make MEGAfloppies 32MB instead of 16MiB.
 
-commit a6a0cf110263d12229aaba2f7e4c890a0ef26054
+[stable] commit a6a0cf110263d12229aaba2f7e4c890a0ef26054
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 14 20:45:47 2019 +1030
 
     update iomap.txt
 
-commit 9a02aac5c2c68d745083c7fe7104cdaf1b70986a
+[stable] commit 9a02aac5c2c68d745083c7fe7104cdaf1b70986a
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 14 20:45:41 2019 +1030
 
