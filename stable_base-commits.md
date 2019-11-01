@@ -1,6 +1,197 @@
 Commits that have been picked into stable base are marked **bold**:
 
 ***
+commit bd8b17cb77061be505f849bd92fef3983c3a9694
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Wed Oct 30 20:12:51 2019 +1030
+
+    add missing sid_coeffs_mux file to nexys4ddr-widget target
+
+commit e98d6c4f25fceb14ba8bf7dd20c177f98b4bffcf
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Tue Oct 29 18:42:56 2019 +1030
+
+    fix more errors with shared SID coeff table
+
+commit 2802af1a3d909c1859d713ea71808b027299568f
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Tue Oct 29 18:38:46 2019 +1030
+
+    case needs end case, not end if
+
+commit 4809a36e477f7e7e104b555bf4e84758c6d00163
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Tue Oct 29 18:35:16 2019 +1030
+
+    add missing end if
+
+commit 2273162e9cd1000873f8084b9c27a76a2e1875ae
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 28 21:55:51 2019 +1030
+
+    remove duplicate port map (
+
+commit fd9f7d26cba8a2d2227197864aa546d6ddb28f36
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 28 21:54:30 2019 +1030
+
+    fix more errors
+
+commit 3aee7a136dc87ac40b17be97c02319acafe2a734
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 28 21:50:52 2019 +1030
+
+    fix more errors
+
+commit 9de02b9a59d86aa70bfff5c63ecf2b2ce27f7f99
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 28 21:29:33 2019 +1030
+
+    fix missing end entity
+
+commit b3b58166892f3c0b613517c1e3564adb0e09d531
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 28 21:25:30 2019 +1030
+
+    add missing end entity
+
+commit e485d0f1edf86fec68436b9cfc782ec0ef7bbee4
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 28 21:19:20 2019 +1030
+
+    add missing source file
+
+commit eb2670c8fef46b45d3404b1fe913ab76fad40b0c
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 28 21:18:06 2019 +1030
+
+    share SID coefficient table among all SID instances.
+
+commit 70f339747116953edf9957684fdf519804248565
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Sat Oct 26 10:49:22 2019 +1030
+
+    go back to 2 sids, due to lack of BRAMs
+
+commit a67e9f8e7bc4306012aabf929f9ddbb9e337762b
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Sat Oct 26 06:14:05 2019 +1030
+
+    disable 4th SID to free up a BRAM
+
+commit 119d0cf8628d754817e5d745f1745e30fbcbb9ba
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Sat Oct 26 05:51:39 2019 +1030
+
+    fix combining SID pairs
+
+commit 2c92d9c09ccce48172cca4ca5fa64660de2f14c3
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Sat Oct 26 05:48:07 2019 +1030
+
+    fix bug in IO mode 2 key gating logic
+
+commit c756398a8e14c3c480eadba9421f9f8caf61330e
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Sat Oct 26 05:22:44 2019 +1030
+
+    fix silly typo
+
+commit 9ca06618413772ee202538684d2946eda2b6f055
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Sat Oct 26 05:15:33 2019 +1030
+
+    update iomap.txt
+
+commit 466675e19809bbd580c7d12be0a060e1d9a30b47
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Sat Oct 26 05:15:11 2019 +1030
+
+    update VIC-IV auto-documentation lines
+
+commit b297f9c01157dc7b7eb79ff20a4b6471a6e909b7
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Sat Oct 26 05:14:49 2019 +1030
+
+    try implenting 4SID in response to request from Camelot
+
+commit 2f533630b7fc624bab45f4f33a43ac0b5f328db9
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 16:05:30 2019 -0700
+
+    use unused fourth IO mode to make it easier to map the ethernet frame buffer
+
+commit 7c295cd2ce00e93aa3743adcc27431a3c5976053
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 15:42:30 2019 -0700
+
+    fix two ethernet documentation lines
+
+commit b2e2e2ae00d79fabb09d439bb3393f51b96f7a3f
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 15:29:29 2019 -0700
+
+    complete documentation of ethernet command resigter magic values
+
+commit 7f9a49cb1d96b8a9efdaf65cdce6d0ba246d4893
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 13:00:35 2019 -0700
+
+    try to fix multiple driver problem
+
+commit 9d6640a5b552d39a86f27a97cad01fa022173a8f
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 12:31:52 2019 -0700
+
+    add missing definition for request_monitor_halt for uart_monitor wrapper
+
+commit 6414029b6a2b2be7e637cd1454dc068441161e97
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 12:29:28 2019 -0700
+
+    fix more type casts
+
+commit 631053487c54ade06b7142da3c7eaeb22f286482
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 12:27:18 2019 -0700
+
+    use correct type casts
+
+commit 3362670b5fe148534e7889bb8aa289f0ba2231da
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 12:23:26 2019 -0700
+
+    (hopefully) make CPU instigated breakpoints work
+
+commit 38b6927a8cf15b77e5d34e6a84f1e2494023ffd9
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 12:16:10 2019 -0700
+
+    plumb new CPU breakpoint halt request line into the uart monitor
+
+commit 95459a19e611d24e01b02427b2950c11cd28ddca
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 12:15:58 2019 -0700
+
+    why does this keep changing?
+
+commit fa472b615ca0128af194e8e3f4ebc0dcb4e9d6a2
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 12:09:07 2019 -0700
+
+    begin reworking auto-documentation of ethernet commands
+
+commit cb458cd8713798a0b0ee444e1c721b6c539c5e46
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 12:07:56 2019 -0700
+
+    begin implementing new CPU breakpoint mechanism.
+
+commit 1ce15bd7f8dbde9a4c73516892f1628c41aebb91
+Author: Paul Gardner-Stephen <paul@servalproject.org>
+Date:   Mon Oct 21 08:01:35 2019 -0700
+
+    implement switching between 1kb and 2kb ethernet frames for debug streams
 
 commit d0f70b61616365fe33edbf826361281e37c904f2
 Author: Paul Gardner-Stephen <paul@servalproject.org>
