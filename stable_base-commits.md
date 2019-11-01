@@ -3,10 +3,15 @@ Commits that have been picked into stable base are marked **bold**:
 Following development areas has been identified and tagged to the commits:
 
 [stable] commits integrated to become part of stable_base branch, include lot of ethernet related changes
+
 [HDMI] Major video rework to enable HDMI output
+
 [BREAKPOINT] fix/improve CPU breakpoints
+
 [SIDFIXINGS] SID related fixes #112
+
 [FLOPPY2] Support SD mounted D81 and real floppy at the same time (multiple F011 devices)
+
 [MEGAFLOPPY] Support huge D81 images
 
 
