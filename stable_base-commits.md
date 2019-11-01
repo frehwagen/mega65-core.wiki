@@ -964,7 +964,7 @@ Date:   Fri Jul 5 22:47:52 2019 +0930
 
     begin implmenting limiting number of text lines displayed
 
-commit ca29e84d67ea7af5023974919b448226d5a8cf34
+[stable] commit ca29e84d67ea7af5023974919b448226d5a8cf34
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 5 22:16:33 2019 +0930
 
@@ -976,19 +976,19 @@ Date:   Fri Jul 5 22:01:48 2019 +0930
 
     add video output to test target.
 
-commit 9b0542f10f079e458f7efa8421dcf966aefbc712
+[stable] commit 9b0542f10f079e458f7efa8421dcf966aefbc712
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 5 21:09:16 2019 +0930
 
     enable cartridge-initiated IRQ and NMI and count DMAs
 
-commit 2d6dee5ff8e2ed3049f4134e815db1eb6c17c7e2
+[stable] commit 2d6dee5ff8e2ed3049f4134e815db1eb6c17c7e2
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 5 20:37:22 2019 +0930
 
     update freeze menu.
 
-commit 8bc6c2cb02a02e797bff97110fa9f6c5a34f3819
+[stable] commit 8bc6c2cb02a02e797bff97110fa9f6c5a34f3819
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 5 04:30:18 2019 +0930
 
