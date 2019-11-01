@@ -277,19 +277,19 @@ Date:   Mon Oct 14 20:45:12 2019 +1030
 
     add support for 16MiB "MEGA floppies" with 256 tracks and 256 sectors.
 
-commit 7da2949ebeed53a2c1613847b11d4d18de03986b
+[stable] commit 7da2949ebeed53a2c1613847b11d4d18de03986b
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Oct 13 13:35:54 2019 +1030
 
     update auto doc to make table fit on page in user guide
 
-commit c64f89610b19c5203f6e30487f1e58ce9e3df428
+[stable] commit c64f89610b19c5203f6e30487f1e58ce9e3df428
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Oct 12 23:41:03 2019 +1030
 
     update auto-doc lines for ethernet controller
 
-commit 0acdcd4f06654d84874b54fa15626362844167d3
+[stable] commit 0acdcd4f06654d84874b54fa15626362844167d3
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Oct 12 10:04:47 2019 +1030
 
