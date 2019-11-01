@@ -295,13 +295,13 @@ Date:   Sat Oct 12 10:04:47 2019 +1030
 
     correct documentation of $D6E0.6
 
-commit 455171c5c948d1309761524473ea22b1de65cf26
+[stable] commit 455171c5c948d1309761524473ea22b1de65cf26
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Oct 3 06:33:22 2019 +0930
 
     found inverted "clearing" of f_wgate line #110
 
-commit 05630b3c3cae39ed400852054a84dc8a7f54b9e4
+[stable] commit 05630b3c3cae39ed400852054a84dc8a7f54b9e4
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 29 15:02:51 2019 +0930
 
@@ -343,7 +343,7 @@ Date:   Wed Sep 25 14:56:14 2019 +0930
 
     begin adapting mega65 machine to use modified pixel driver setup
 
-commit af5130de3febdb46b7026b648cd1096291958447
+[stable] commit af5130de3febdb46b7026b648cd1096291958447
 Merge: 771bca1e 6d328f83
 Author: gardners <paul@servalproject.org>
 Date:   Sun Sep 29 15:00:27 2019 +0930
@@ -352,7 +352,7 @@ Date:   Sun Sep 29 15:00:27 2019 +0930
     
     Hyppo KickAssembler port
 
-commit 6d328f839aab6c09d948447c90bb5c58b79e6454
+[stable] commit 6d328f839aab6c09d948447c90bb5c58b79e6454
 Author: André Wösten <andre@woesten.com>
 Date:   Sat Sep 28 23:17:52 2019 +0200
 
@@ -442,7 +442,7 @@ Date:   Mon Sep 23 21:21:56 2019 +0930
 
     begin refactoring pixel_driver to use explicit pixel numbers
 
-commit 5de44217c144cd57adb0a628c88bc166c24e34c7
+[stable] commit 5de44217c144cd57adb0a628c88bc166c24e34c7
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 15:34:48 2019 +0930
 
@@ -496,7 +496,7 @@ Date:   Sun Sep 22 00:29:48 2019 +0930
 
     play around with vertical raster bars
 
-commit 4d394acfe6bc69a6da2f2a6b10d60cea7d14afbb
+[stable] commit 4d394acfe6bc69a6da2f2a6b10d60cea7d14afbb
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 22 00:29:37 2019 +0930
 
