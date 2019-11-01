@@ -580,79 +580,79 @@ Date:   Fri Sep 20 20:21:07 2019 +0930
 
     **fix some synthesis errors for n4ddr target**
 
-commit 232afe2700bcbef04e4dd5a2e1e473806bc6d495
+[stable] commit 232afe2700bcbef04e4dd5a2e1e473806bc6d495
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 10:24:40 2019 +0930
 
     fix stupid error #104
 
-commit 81a22daf2eb3b21e230e6441409fecc06009721c
+[stable] commit 81a22daf2eb3b21e230e6441409fecc06009721c
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 10:20:16 2019 +0930
 
     Fix CIA timer b counting modes #104
 
-commit 3c94ce620dc93bb196573dd1e4b27d36ec57b8bc
+[stable] commit 3c94ce620dc93bb196573dd1e4b27d36ec57b8bc
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 09:35:52 2019 +0930
 
     actually turn floppy motor on
 
-commit 02b76ea6bfb737c37209b212afa3f0388b18e0e9
+[stable] commit 02b76ea6bfb737c37209b212afa3f0388b18e0e9
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 09:30:30 2019 +0930
 
     add simple floppy status diagnostic program.
 
-commit 1608ce1838ec02f4d9b0f62810e8705f07972431
+[stable] commit 1608ce1838ec02f4d9b0f62810e8705f07972431
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Sep 20 09:30:15 2019 +0930
 
     add volume wheels and touch status to i2cstatus display
 
-commit 3d1ba5db86564da1237131426bdd724ec10814dc
+[stable] commit 3d1ba5db86564da1237131426bdd724ec10814dc
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Wed Sep 18 16:23:16 2019 +0930
 
     add missing file
 
-commit 80b69fa366fa85acc72108432efcba9c6bfc30c9
+[stable] commit 80b69fa366fa85acc72108432efcba9c6bfc30c9
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 16 21:58:51 2019 +0930
 
     fix more errors with volume knob plumbing
 
-commit 19fce0e1f09e8713bc6ddabcb0b6fc3770501840
+[stable] commit 19fce0e1f09e8713bc6ddabcb0b6fc3770501840
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 16 21:51:28 2019 +0930
 
     fix more errors
 
-commit accf39aa986b14b032e0e8ebaf289f31b2105fb0
+[stable] commit accf39aa986b14b032e0e8ebaf289f31b2105fb0
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 16 21:46:43 2019 +0930
 
     fix various problems with volume knobs
 
-commit 10f626721257d42b881eee30e588dcb59539d839
+[stable] commit 10f626721257d42b881eee30e588dcb59539d839
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 16 21:36:46 2019 +0930
 
     plumb volume knob levels into audio mixer and LCD PWM generator
 
-commit 54f8d4c0819eb5c55eafa5cce3a4012402de216b
+[stable] commit 54f8d4c0819eb5c55eafa5cce3a4012402de216b
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 16 17:30:07 2019 +0930
 
     begin creating smoothed ADC readings from I2C wrapper
 
-commit 2679af53da9c3cd88b5b4503ad7c1cdeed7146ed
+[stable] commit 2679af53da9c3cd88b5b4503ad7c1cdeed7146ed
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 16 11:47:38 2019 +0930
 
     add missing power_down plumbing
 
-commit 0d0f37e2f7382e65bc96768b57d9e5b765b0204f
+[stable] commit 0d0f37e2f7382e65bc96768b57d9e5b765b0204f
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 16 11:42:23 2019 +0930
 
