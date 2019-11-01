@@ -223,37 +223,37 @@ Date:   Thu Oct 17 09:08:58 2019 +1030
 
     begin adding support for using real floppy drive as 2nd 1565
 
-commit 3bab7ec3e852b497698c4e894235478dbfa2a112
+[MEGAFLOPPY] commit 3bab7ec3e852b497698c4e894235478dbfa2a112
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 14 21:15:47 2019 +1030
 
     fix field width when setting disk image offsets
 
-commit b0ed8d7701aa60df860074d743c1946dab651fd4
+[MEGAFLOPPY] commit b0ed8d7701aa60df860074d743c1946dab651fd4
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 14 21:10:56 2019 +1030
 
     fix another typo
 
-commit d52085b5dcc0c6758ed8ef697f7f70f18d7454c5
+[MEGAFLOPPY] commit d52085b5dcc0c6758ed8ef697f7f70f18d7454c5
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 14 21:09:36 2019 +1030
 
     fix typo in meega floppy signal names
 
-commit 81c284ca81d01acc8379a12f1b14d405eff9f596
+[MEGAFLOPPY] commit 81c284ca81d01acc8379a12f1b14d405eff9f596
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 14 21:07:39 2019 +1030
 
     fix error in MEGAfloppy detection
 
-commit 3aa6e40a645afdc7911b85a81adc57b3a844eec9
+[MEGAFLOPPY] commit 3aa6e40a645afdc7911b85a81adc57b3a844eec9
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 14 21:06:17 2019 +1030
 
     correct size of MEGAfloppies to 64MiB.
 
-commit 86b8cc440b90ce394f38e532905e43e878d3302b
+[MEGAFLOPPY] commit 86b8cc440b90ce394f38e532905e43e878d3302b
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 14 21:00:19 2019 +1030
 
@@ -271,7 +271,7 @@ Date:   Mon Oct 14 20:45:41 2019 +1030
 
     update auto docs
 
-commit 50ffe37e9fe85a3f87a706796b96e8118fae13d9
+[MEGAFLOPPY] commit 50ffe37e9fe85a3f87a706796b96e8118fae13d9
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Oct 14 20:45:12 2019 +1030
 
