@@ -742,7 +742,7 @@ Date:   Thu Aug 1 07:31:25 2019 +0930
 
     **make M65 target required for machine.vhdl. set target in M65R1 and megaphone r1 targets**
 
-commit ce3f37378f5a4ee628961e89e95e8a9bc73941ba
+[stable] commit ce3f37378f5a4ee628961e89e95e8a9bc73941ba
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Jul 13 21:08:31 2019 +0930
 
@@ -754,7 +754,7 @@ Date:   Sat Jul 13 21:08:31 2019 +0930
 
     **fix hyper_xface reference**
 
-commit d40f71f4feb9d9e6d352a1c00d807ff0a9c1f805
+[stable] commit d40f71f4feb9d9e6d352a1c00d807ff0a9c1f805
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Jul 13 20:23:35 2019 +0930
 
@@ -874,7 +874,7 @@ Date:   Thu Jul 11 11:27:24 2019 +0930
 
     add missing signal
 
-commit 653a3ec54012b4b160cb86f89195a47d63bf3843
+[stable] commit 653a3ec54012b4b160cb86f89195a47d63bf3843
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 11:27:05 2019 +0930
 
