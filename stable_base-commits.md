@@ -580,137 +580,137 @@ Date:   Fri Sep 20 20:21:07 2019 +0930
 
     **fix some synthesis errors for n4ddr target**
 
-[stable] commit 232afe2700bcbef04e4dd5a2e1e473806bc6d495
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Sep 20 10:24:40 2019 +0930
+**[stable] commit 232afe2700bcbef04e4dd5a2e1e473806bc6d495**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Sep 20 10:24:40 2019 +0930**
 
-    fix stupid error #104
+    **fix stupid error #104**
 
-[stable] commit 81a22daf2eb3b21e230e6441409fecc06009721c
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Sep 20 10:20:16 2019 +0930
+**[stable] commit 81a22daf2eb3b21e230e6441409fecc06009721c**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Sep 20 10:20:16 2019 +0930**
 
-    Fix CIA timer b counting modes #104
+    **Fix CIA timer b counting modes #104**
 
-[stable] commit 3c94ce620dc93bb196573dd1e4b27d36ec57b8bc
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Sep 20 09:35:52 2019 +0930
+**[stable] commit 3c94ce620dc93bb196573dd1e4b27d36ec57b8bc**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Sep 20 09:35:52 2019 +0930**
 
-    actually turn floppy motor on
+    **actually turn floppy motor on**
 
-[stable] commit 02b76ea6bfb737c37209b212afa3f0388b18e0e9
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Sep 20 09:30:30 2019 +0930
+**[stable] commit 02b76ea6bfb737c37209b212afa3f0388b18e0e9**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Sep 20 09:30:30 2019 +0930**
 
-    add simple floppy status diagnostic program.
+    **add simple floppy status diagnostic program.**
 
-[stable] commit 1608ce1838ec02f4d9b0f62810e8705f07972431
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Sep 20 09:30:15 2019 +0930
+**[stable] commit 1608ce1838ec02f4d9b0f62810e8705f07972431**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Sep 20 09:30:15 2019 +0930**
 
-    add volume wheels and touch status to i2cstatus display
+    **add volume wheels and touch status to i2cstatus display**
 
-[stable] commit 3d1ba5db86564da1237131426bdd724ec10814dc
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Wed Sep 18 16:23:16 2019 +0930
+**[stable] commit 3d1ba5db86564da1237131426bdd724ec10814dc**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Wed Sep 18 16:23:16 2019 +0930**
 
-    add missing file
+    **add missing file**
 
-[stable] commit 80b69fa366fa85acc72108432efcba9c6bfc30c9
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Mon Sep 16 21:58:51 2019 +0930
+**[stable] commit 80b69fa366fa85acc72108432efcba9c6bfc30c9**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Mon Sep 16 21:58:51 2019 +0930**
 
-    fix more errors with volume knob plumbing
+    **fix more errors with volume knob plumbing**
 
-[stable] commit 19fce0e1f09e8713bc6ddabcb0b6fc3770501840
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Mon Sep 16 21:51:28 2019 +0930
+**[stable] commit 19fce0e1f09e8713bc6ddabcb0b6fc3770501840**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Mon Sep 16 21:51:28 2019 +0930**
 
-    fix more errors
+    **fix more errors**
 
-[stable] commit accf39aa986b14b032e0e8ebaf289f31b2105fb0
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Mon Sep 16 21:46:43 2019 +0930
+**[stable] commit accf39aa986b14b032e0e8ebaf289f31b2105fb0**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Mon Sep 16 21:46:43 2019 +0930**
 
-    fix various problems with volume knobs
+    **fix various problems with volume knobs**
 
-[stable] commit 10f626721257d42b881eee30e588dcb59539d839
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Mon Sep 16 21:36:46 2019 +0930
+**[stable] commit 10f626721257d42b881eee30e588dcb59539d839**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Mon Sep 16 21:36:46 2019 +0930**
 
-    plumb volume knob levels into audio mixer and LCD PWM generator
+    **plumb volume knob levels into audio mixer and LCD PWM generator**
 
-[stable] commit 54f8d4c0819eb5c55eafa5cce3a4012402de216b
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Mon Sep 16 17:30:07 2019 +0930
+**[stable] commit 54f8d4c0819eb5c55eafa5cce3a4012402de216b**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Mon Sep 16 17:30:07 2019 +0930**
 
-    begin creating smoothed ADC readings from I2C wrapper
+    **begin creating smoothed ADC readings from I2C wrapper**
 
-[stable] commit 2679af53da9c3cd88b5b4503ad7c1cdeed7146ed
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Mon Sep 16 11:47:38 2019 +0930
+**[stable] commit 2679af53da9c3cd88b5b4503ad7c1cdeed7146ed**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Mon Sep 16 11:47:38 2019 +0930**
 
-    add missing power_down plumbing
+    **add missing power_down plumbing**
 
-[stable] commit 0d0f37e2f7382e65bc96768b57d9e5b765b0204f
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Mon Sep 16 11:42:23 2019 +0930
+**[stable] commit 0d0f37e2f7382e65bc96768b57d9e5b765b0204f**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Mon Sep 16 11:42:23 2019 +0930**
 
-    work on MEGAphone r2, including power down control
+    **work on MEGAphone r2, including power down control**
 
-[stable] commit 0e9929b52b4bcc34e2f3f1d6b00582e076f35b54
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Thu Sep 12 22:14:58 2019 +0930
+**[stable] commit 0e9929b52b4bcc34e2f3f1d6b00582e076f35b54**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Thu Sep 12 22:14:58 2019 +0930**
 
-    fix error in supported hardware list
+    **fix error in supported hardware list**
 
-[stable] commit 4778dfa8583df1ef9c56a70202455051572d8927
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Thu Sep 12 10:13:57 2019 +0930
+**[stable] commit 4778dfa8583df1ef9c56a70202455051572d8927**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Thu Sep 12 10:13:57 2019 +0930**
 
-    update supported hardware
+    **update supported hardware**
 
-[stable] commit 7408d734352ca68d62ef901f7e17bd33808834b8
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Tue Sep 10 11:01:59 2019 +0930
+**[stable] commit 7408d734352ca68d62ef901f7e17bd33808834b8**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Tue Sep 10 11:01:59 2019 +0930**
 
-    fix documentation of SPL
+    **fix documentation of SPL**
 
-[stable] commit 1565e355e5ee0914b83885aebb47d6ac4d1521d2
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Mon Sep 9 19:59:20 2019 +0930
+**[stable] commit 1565e355e5ee0914b83885aebb47d6ac4d1521d2**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Mon Sep 9 19:59:20 2019 +0930**
 
-    try to fix buffered UART RX buffer empty flag handling
+    **try to fix buffered UART RX buffer empty flag handling**
 
-[stable] commit 94a61c40668ea5c7ad659a6d4fd2eeed4659a855
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Mon Sep 9 12:17:04 2019 +0930
+**[stable] commit 94a61c40668ea5c7ad659a6d4fd2eeed4659a855**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Mon Sep 9 12:17:04 2019 +0930**
 
-    remove debug output
+    **remove debug output**
 
-[stable] commit 372b9334b49193c304a801fb106b897e454f5fd6
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Mon Sep 9 12:15:29 2019 +0930
+**[stable] commit 372b9334b49193c304a801fb106b897e454f5fd6**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Mon Sep 9 12:15:29 2019 +0930**
 
-    add test program for pulseoximeter on buffered uart
+    **add test program for pulseoximeter on buffered uart**
 
-[stable] commit 85449bfc9b50e9b8922e496855e237914a0f5f94
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Thu Sep 5 07:07:42 2019 +0930
+**[stable] commit 85449bfc9b50e9b8922e496855e237914a0f5f94**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Thu Sep 5 07:07:42 2019 +0930**
 
-    Make 32-bit ADC and SBC use C flag. Issue #96
+    **Make 32-bit ADC and SBC use C flag. Issue #96**
 
-[stable] commit 9159db49a02d8551b1b8aac76b57e9fb2efc05d5
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Tue Aug 27 20:39:50 2019 +0200
+**[stable] commit 9159db49a02d8551b1b8aac76b57e9fb2efc05d5**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Tue Aug 27 20:39:50 2019 +0200**
 
-    try reducing bit stream load rate from 66 to 33 for Nexys4DDR+widget board
+    **try reducing bit stream load rate from 66 to 33 for Nexys4DDR+widget board**
 
-[stable] commit 1fda5a822bcddb692bbdd2892b8ecada882ec3e5
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Aug 16 06:42:41 2019 +0930
+**[stable] commit 1fda5a822bcddb692bbdd2892b8ecada882ec3e5**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Aug 16 06:42:41 2019 +0930**
 
-    remove duplicated initialisation
+    **remove duplicated initialisation**
 
 **[stable] commit ba578f2ff430c68fc792305ffcca68d63850b058**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
@@ -724,11 +724,11 @@ Date:   Fri Aug 16 06:42:41 2019 +0930
 
     **add missing enum definition for more targets.**
 
-[stable] commit 4f596f96e9b06a66805d42efba29d3a0990e5e78
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Thu Aug 1 07:31:25 2019 +0930
+**[stable] commit 4f596f96e9b06a66805d42efba29d3a0990e5e78**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Thu Aug 1 07:31:25 2019 +0930**
 
-    Fix issues #94 and #95
+    **Fix issues #94 and #95**
 
 **[stable] commit 9869fea227c89380d4789de8ec7e4b1ce729665d**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
@@ -742,11 +742,11 @@ Date:   Thu Aug 1 07:31:25 2019 +0930
 
     **make M65 target required for machine.vhdl. set target in M65R1 and megaphone r1 targets**
 
-[stable] commit ce3f37378f5a4ee628961e89e95e8a9bc73941ba
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Sat Jul 13 21:08:31 2019 +0930
+**[stable] commit ce3f37378f5a4ee628961e89e95e8a9bc73941ba**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Sat Jul 13 21:08:31 2019 +0930**
 
-    a little more work on GIF parser
+    **a little more work on GIF parser**
 
 **[stable] commit a8a9116a83500841be3ab6417d5c3a6bd82eed46**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
@@ -754,11 +754,11 @@ Date:   Sat Jul 13 21:08:31 2019 +0930
 
     **fix hyper_xface reference**
 
-[stable] commit d40f71f4feb9d9e6d352a1c00d807ff0a9c1f805
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Sat Jul 13 20:23:35 2019 +0930
+**[stable] commit d40f71f4feb9d9e6d352a1c00d807ff0a9c1f805**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Sat Jul 13 20:23:35 2019 +0930**
 
-    add missing hyperram component to megaphoner1 target
+    **add missing hyperram component to megaphoner1 target**
 
 **[stable] commit a02268a71de115aca2b5406cc7fb570396fa0df3**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
@@ -874,17 +874,17 @@ Date:   Thu Jul 11 11:27:24 2019 +0930
 
     add missing signal
 
-[stable] commit 653a3ec54012b4b160cb86f89195a47d63bf3843
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Thu Jul 11 11:27:05 2019 +0930
+**[stable] commit 653a3ec54012b4b160cb86f89195a47d63bf3843**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Thu Jul 11 11:27:05 2019 +0930**
 
-    allow more time with reset low on cart port.
+    **allow more time with reset low on cart port.**
 
-[stable] commit 5f25f3acabee9e38a4d8e02a340bd8e83df0121d
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Thu Jul 11 11:26:31 2019 +0930
+**[stable] commit 5f25f3acabee9e38a4d8e02a340bd8e83df0121d**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Thu Jul 11 11:26:31 2019 +0930**
 
-    don't probe $DF00 on startup (only was needed for R1 PCB)
+    **don't probe $DF00 on startup (only was needed for R1 PCB)**
 
 [HDMI] commit 5d36a20519df566e5d6d45ec1faf6d6ac15b9d44
 Author: Paul Gardner-Stephen <paul@servalproject.org>
@@ -964,11 +964,11 @@ Date:   Fri Jul 5 22:47:52 2019 +0930
 
     begin implmenting limiting number of text lines displayed
 
-[stable] commit ca29e84d67ea7af5023974919b448226d5a8cf34
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Jul 5 22:16:33 2019 +0930
+**[stable] commit ca29e84d67ea7af5023974919b448226d5a8cf34**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Jul 5 22:16:33 2019 +0930**
 
-    count /EXROM and /GAME transitions also
+    **count /EXROM and /GAME transitions also**
 
 [HDMI] commit 01994698ca6ecf6d495c43a1f978dedbb4820c11
 Author: Paul Gardner-Stephen <paul@servalproject.org>
@@ -976,21 +976,21 @@ Date:   Fri Jul 5 22:01:48 2019 +0930
 
     add video output to test target.
 
-[stable] commit 9b0542f10f079e458f7efa8421dcf966aefbc712
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Jul 5 21:09:16 2019 +0930
+**[stable] commit 9b0542f10f079e458f7efa8421dcf966aefbc712**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Jul 5 21:09:16 2019 +0930**
 
-    enable cartridge-initiated IRQ and NMI and count DMAs
+    **enable cartridge-initiated IRQ and NMI and count DMAs**
 
-[stable] commit 2d6dee5ff8e2ed3049f4134e815db1eb6c17c7e2
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Jul 5 20:37:22 2019 +0930
+**[stable] commit 2d6dee5ff8e2ed3049f4134e815db1eb6c17c7e2**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Jul 5 20:37:22 2019 +0930**
 
-    update freeze menu.
+    **update freeze menu.**
 
-[stable] commit 8bc6c2cb02a02e797bff97110fa9f6c5a34f3819
-Author: Paul Gardner-Stephen <paul@servalproject.org>
-Date:   Fri Jul 5 04:30:18 2019 +0930
+**[stable] commit 8bc6c2cb02a02e797bff97110fa9f6c5a34f3819**
+**Author: Paul Gardner-Stephen <paul@servalproject.org>**
+**Date:   Fri Jul 5 04:30:18 2019 +0930**
 
-    implement fake reset sequence to cartridge port.
+    **implement fake reset sequence to cartridge port.**
 
