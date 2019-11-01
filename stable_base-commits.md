@@ -193,25 +193,25 @@ Date:   Mon Oct 21 08:01:35 2019 -0700
 
     implement switching between 1kb and 2kb ethernet frames for debug streams
 
-commit d0f70b61616365fe33edbf826361281e37c904f2
+[HDMI] commit d0f70b61616365fe33edbf826361281e37c904f2
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Oct 18 09:54:44 2019 -0700****
 
     fix more errors and clean out some deprecated signals
 
-commit b0ab2a39563025eb2c623eb2dbc6058120e6caf7
+[HDMI] commit b0ab2a39563025eb2c623eb2dbc6058120e6caf7
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Oct 18 09:51:39 2019 -0700
 
     fix a typo in signal name
 
-commit 18e33e02da02a8f2546a3bd50d3f589315ef552c
+[HDMI] commit 18e33e02da02a8f2546a3bd50d3f589315ef552c
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Oct 18 09:30:49 2019 -0700
 
     add missing signals
 
-commit e2c76140c3bcef02f21887c144040638e9964952
+[HDMI] commit e2c76140c3bcef02f21887c144040638e9964952
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Oct 18 09:25:52 2019 -0700
 
@@ -307,37 +307,37 @@ Date:   Sun Sep 29 15:02:51 2019 +0930
 
     add missing dependency on version.asm for HYPPO.BIN
 
-commit ac0cad49384d2bedbc3e925f58bd4a079fccf94b
+[HDMI] commit ac0cad49384d2bedbc3e925f58bd4a079fccf94b
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 29 15:01:01 2019 +0930
 
     try to fix pixel output during HSYNC bug
 
-commit f98218e278983465a15efedffb045ac496a07c5f
+[HDMI] commit f98218e278983465a15efedffb045ac496a07c5f
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Wed Sep 25 20:54:23 2019 +0930
 
     try to fix VIC-IV char/sprite/bitplane fetch logic with new video modes
 
-commit 05f3dbd1f18b41ef3c84d5888d7e4b3dec726cd8
+[HDMI] commit 05f3dbd1f18b41ef3c84d5888d7e4b3dec726cd8
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Wed Sep 25 20:03:56 2019 +0930
 
     debug blank display with real targets and new video driver.
 
-commit d812dd58a3c5f3f983eb57ef04d81c335bdf57d1
+[HDMI] commit d812dd58a3c5f3f983eb57ef04d81c335bdf57d1
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Wed Sep 25 20:03:44 2019 +0930
 
     fix synthesis error with new video driver
 
-commit bbab36bd159cf25e0b31dd59c508f731212b64f0
+[HDMI] commit bbab36bd159cf25e0b31dd59c508f731212b64f0
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Wed Sep 25 16:11:29 2019 +0930
 
     move megaphone and mega65 targets to new video driver stuff
 
-commit 2759a80de0af76dd7cb49bda9af0aea5a2d72bc5
+[HDMI] commit 2759a80de0af76dd7cb49bda9af0aea5a2d72bc5
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Wed Sep 25 14:56:14 2019 +0930
 
@@ -358,85 +358,85 @@ Date:   Sat Sep 28 23:17:52 2019 +0200
 
     feat(hyppo): port to kickass on development branch
 
-commit 771bca1e11be9dc8acc74aca95c2fa2b47b8a9b5
+[HDMI] commit 771bca1e11be9dc8acc74aca95c2fa2b47b8a9b5
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Sep 24 23:28:42 2019 +0930
 
     get video frames in 576p PAL/NTSC pretty much right
 
-commit bbefac9a793c977d59fb38c2442aa23ed2285e08
+[HDMI] commit bbefac9a793c977d59fb38c2442aa23ed2285e08
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Sep 24 21:46:49 2019 +0930
 
     begin simplifying frame generator and pixel driver to use new clock relationships
 
-commit 3d91a35343a83941b72b4c0596fce99fb68354e3
+[HDMI] commit 3d91a35343a83941b72b4c0596fce99fb68354e3
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 23:52:05 2019 +0930
 
     try to debug pixel writing
 
-commit 0d9335e985f6d7d26005c586128a6b6c664b22b3
+[HDMI] commit 0d9335e985f6d7d26005c586128a6b6c664b22b3
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 23:51:01 2019 +0930
 
     more work shifting to native 27MHz video output clock.
 
-commit 89bac9d8567b30306983cfc4fb35afc957492371
+[HDMI] commit 89bac9d8567b30306983cfc4fb35afc957492371
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 22:50:53 2019 +0930
 
     fix synthesis error
 
-commit 2d1ae5c629c5ceabb662a07da9bbcc102f655068
+[HDMI] commit 2d1ae5c629c5ceabb662a07da9bbcc102f655068
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 22:44:20 2019 +0930
 
     use only 27MHz pixel clock in frame generator
 
-commit 783c3bc0576ad6404eaaf486db0feabe85be271f
+[HDMI] commit 783c3bc0576ad6404eaaf486db0feabe85be271f
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 22:28:35 2019 +0930
 
     fix synthesis errors
 
-commit 08a55f4135f564d0353b472234330d36486fd67e
+[HDMI] commit 08a55f4135f564d0353b472234330d36486fd67e
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 22:12:41 2019 +0930
 
     begin replacing FIFO with a simple raster buffer in pixel_driver
 
-commit 83d22dac2d7f51dd90ab7525dec80934d0d0fad5
+[HDMI] commit 83d22dac2d7f51dd90ab7525dec80934d0d0fad5
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 21:57:41 2019 +0930
 
     further tweaking the display position
 
-commit a69327e4900ea51a18861db9a6447acc1ca761d2
+[HDMI] commit a69327e4900ea51a18861db9a6447acc1ca761d2
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 21:50:34 2019 +0930
 
     fix HSYNC position for 50Hz mode
 
-commit e7f5c79e35a1a2cdc308d6f5642a8eebf58d324e
+[HDMI] commit e7f5c79e35a1a2cdc308d6f5642a8eebf58d324e
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 21:43:02 2019 +0930
 
     make PAL and NTSC video modes more closely match official mode lines
 
-commit f48fb9309ac0063e76515aa88b9500ed95f52674
+[HDMI] commit f48fb9309ac0063e76515aa88b9500ed95f52674
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 21:35:21 2019 +0930
 
     try to synchronise green pattern to frame output
 
-commit 52320557036526af01c284e768761e797950e1da
+[HDMI] commit 52320557036526af01c284e768761e797950e1da
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 21:30:12 2019 +0930
 
     try to use exactly 720x480 60Hz
 
-commit 9cdaf506a08eef6bc33aaef1270e8a2a7150c4c7
+[HDMI] commit 9cdaf506a08eef6bc33aaef1270e8a2a7150c4c7
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Mon Sep 23 21:21:56 2019 +0930
 
@@ -448,49 +448,49 @@ Date:   Mon Sep 23 15:34:48 2019 +0930
 
     add joystick driven pointer for i2c status program
 
-commit e322fe23d3620d2ff02bd1e747f34b03254385e2
+[HDMI] commit e322fe23d3620d2ff02bd1e747f34b03254385e2
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 22 23:26:54 2019 +0930
 
     begin reworking mega65r2 target to use HDMI video modes
 
-commit dd071f0458d9c0ad8353dca6191ae9d887cea83b
+[HDMI] commit dd071f0458d9c0ad8353dca6191ae9d887cea83b
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 22 22:26:41 2019 +0930
 
     first cut at moving to HDMI compatible video modes.
 
-commit aa44b56dcc4602bcd0c8fa69134d763847ab198f
+[HDMI] commit aa44b56dcc4602bcd0c8fa69134d763847ab198f
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 22 22:11:35 2019 +0930
 
     move to HDMI / 27MHz pixel clock video modes in clock generation
 
-commit a0bc6b29b57f649208f886c6dea9eb550ab96d1d
+[HDMI] commit a0bc6b29b57f649208f886c6dea9eb550ab96d1d
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 22 01:08:52 2019 +0930
 
     fix problems with 60Hz video mode on route towards using 27MHz PAL/NTSC modes
 
-commit cdcb66a5c47edb67894efe721620cd951767ed67
+[HDMI] commit cdcb66a5c47edb67894efe721620cd951767ed67
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 22 00:35:10 2019 +0930
 
     and really fix it
 
-commit 843ec846a76b0331df3fa8cc6e04481b97d85553
+[HDMI] commit 843ec846a76b0331df3fa8cc6e04481b97d85553
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 22 00:32:42 2019 +0930
 
     fix problems with last commmit
 
-commit c63ddd3f5067b2eb1bf6d80eecd54783bef635d3
+[HDMI] commit c63ddd3f5067b2eb1bf6d80eecd54783bef635d3
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 22 00:30:07 2019 +0930
 
     try to use HDMI PAL/NTSC video modes more correctly.
 
-commit 9c2e8cb46d0c9bf87e6e5c69b7d2a9db44990fd1
+[HDMI] commit 9c2e8cb46d0c9bf87e6e5c69b7d2a9db44990fd1
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sun Sep 22 00:29:48 2019 +0930
 
@@ -502,7 +502,7 @@ Date:   Sun Sep 22 00:29:37 2019 +0930
 
     run etherload at 40mhz
 
-commit 9238544ec08521ca209bb62141c8269a231e8b37
+[HDMI] commit 9238544ec08521ca209bb62141c8269a231e8b37
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Sep 21 23:55:24 2019 +0930
 
@@ -790,85 +790,85 @@ Date:   Sat Jul 13 20:23:35 2019 +0930
 
     **plumb signals to modem 1 (nearest edge of PCB) for megaphone r1**
 
-commit fe9d917ab0ac0fd8d33ad91684c5413e59d528dc
+[HDMI] commit fe9d917ab0ac0fd8d33ad91684c5413e59d528dc
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 12 10:00:20 2019 +0930
 
     and yet more horizontal position fine-tuning.
 
-commit 55dba043752d0b567afa7ab92917847d412b589f
+[HDMI] commit 55dba043752d0b567afa7ab92917847d412b589f
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 12 06:11:25 2019 +0930
 
     more fine adjusting horizontal position
 
-commit 98e791bd6f72cc51bd92233d41fd099bacc28c7e
+[HDMI] commit 98e791bd6f72cc51bd92233d41fd099bacc28c7e
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 12 02:34:05 2019 +0930
 
     shift screen a little to the left.
 
-commit 75c3cec857dd762a5d5f5109f4b80b991f1f5acf
+[HDMI] commit 75c3cec857dd762a5d5f5109f4b80b991f1f5acf
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 12 00:23:03 2019 +0930
 
     shift 60hz display down somewhat.
 
-commit 956822afa64a52a1f3f1ec9ee970319c6feff4e9
+[HDMI] commit 956822afa64a52a1f3f1ec9ee970319c6feff4e9
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 12 00:11:54 2019 +0930
 
     get rid of black line in vsync and simplify.
 
-commit d141e74bbe490678ce2779078e303c77f6fd1185
+[HDMI] commit d141e74bbe490678ce2779078e303c77f6fd1185
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 23:01:05 2019 +0930
 
     try to shove screen left a bit to correct centreing.
 
-commit f87a9c81788266cbe0b2aa21830fac0c9e493792
+[HDMI] commit f87a9c81788266cbe0b2aa21830fac0c9e493792
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 22:59:21 2019 +0930
 
     fix right border position for 40 column mode.
 
-commit 4b1695b78d1bc1184463297c46c8358a36ee2eee
+[HDMI] commit 4b1695b78d1bc1184463297c46c8358a36ee2eee
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 22:12:54 2019 +0930
 
     don't make 40 column border start earlier than 80 column one
 
-commit ae55fb266f7710fbbb3ecd0732087a22de11865e
+[HDMI] commit ae55fb266f7710fbbb3ecd0732087a22de11865e
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 22:10:21 2019 +0930
 
     move 50hz char display up a bit.
 
-commit 41efc70b9b4e57bf2e0236c713d00c0f29f05d0d
+[HDMI] commit 41efc70b9b4e57bf2e0236c713d00c0f29f05d0d
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 21:38:11 2019 +0930
 
     try to get rid of horizontal line at bottom of 60hz screen
 
-commit 98cacf8cfb021d76744ebc5f0cbeb014f356343e
+[HDMI] commit 98cacf8cfb021d76744ebc5f0cbeb014f356343e
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 21:37:14 2019 +0930
 
     correct position of char display in 40 column mode: move right one pixel.
 
-commit 69f1f2c7b5590f8fdb8ea1d0408542d9c1a63df8
+[HDMI] commit 69f1f2c7b5590f8fdb8ea1d0408542d9c1a63df8
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 20:30:54 2019 +0930
 
     more finetuning frame positions.
 
-commit 241afa4040f9347ec6e25aa3bfa3b92865ccf266
+[HDMI] commit 241afa4040f9347ec6e25aa3bfa3b92865ccf266
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 19:43:33 2019 +0930
 
     further tweaking video mode parameters.
 
-commit c85b9734684210b8d8312c43331ccc28bcde1c7d
+[HDMI] commit c85b9734684210b8d8312c43331ccc28bcde1c7d
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 11:27:24 2019 +0930
 
@@ -886,79 +886,79 @@ Date:   Thu Jul 11 11:26:31 2019 +0930
 
     don't probe $DF00 on startup (only was needed for R1 PCB)
 
-commit 5d36a20519df566e5d6d45ec1faf6d6ac15b9d44
+[HDMI] commit 5d36a20519df566e5d6d45ec1faf6d6ac15b9d44
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Thu Jul 11 11:25:54 2019 +0930
 
     adjust frame positions for 50 and 60hz video modes.
 
-commit 39eb11af7cfd35c8874e949b4ee6142a4e9ee992
+[HDMI] commit 39eb11af7cfd35c8874e949b4ee6142a4e9ee992
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Jul 9 23:16:06 2019 +0930
 
     fix some problems with phi2 generation
 
-commit c1a79a2fde330b4b1667fb2040e26d637c869c83
+[HDMI] commit c1a79a2fde330b4b1667fb2040e26d637c869c83
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Jul 9 22:56:50 2019 +0930
 
     add 40mhz clock inputs to pixel driver
 
-commit 06bfeccebfc6413c8d25e20f1f661410566de2e5
+[HDMI] commit 06bfeccebfc6413c8d25e20f1f661410566de2e5
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Jul 9 22:46:40 2019 +0930
 
     begin implementing phi2 clock pulse output from video frame generator.
 
-commit 08168339c4acca1407c66b2aad90a6e2f6367691
+[HDMI] commit 08168339c4acca1407c66b2aad90a6e2f6367691
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Jul 9 22:19:41 2019 +0930
 
     fix display height for PAL and NTSC
 
-commit c52a38dcce5e1feb0102a690e8965295d441d80a
+[HDMI] commit c52a38dcce5e1feb0102a690e8965295d441d80a
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Jul 9 21:59:25 2019 +0930
 
     try 640x480 60Hz NTSC simulation mode with more exact timing.
 
-commit 3d929cb91da97986e3202d7fb167b5ef08337d5f
+[HDMI] commit 3d929cb91da97986e3202d7fb167b5ef08337d5f
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Jul 9 21:22:56 2019 +0930
 
     try to match PAL and NTSC video modes more closely.
 
-commit 4462924e8ae4f6ff50c372c3d7e740216adf4f52
+[HDMI] commit 4462924e8ae4f6ff50c372c3d7e740216adf4f52
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Jul 9 21:21:23 2019 +0930
 
     correct end of chargen delay to 3 raster lines
 
-commit 73ddb43962f91b1ccc7db06184996362817b214d
+[HDMI] commit 73ddb43962f91b1ccc7db06184996362817b214d
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Tue Jul 9 20:51:56 2019 +0930
 
     make chargen end raster delay counter variable via $D07D for debugging.
 
-commit a8a8731f98c4c78c952a9f2fd02df9190e69f0ad
+[HDMI] commit a8a8731f98c4c78c952a9f2fd02df9190e69f0ad
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Jul 6 01:14:26 2019 +0930
 
     try to fix erasure of last physical raster of chargen
 
-commit 58418087d132d3c9d560f5c4a48ad14318574518
+[HDMI] commit 58418087d132d3c9d560f5c4a48ad14318574518
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Sat Jul 6 00:29:29 2019 +0930
 
     fix number of displayed rows of text
 
-commit c308a1a50263b01777e5f6963e5c944eebcae61f
+[HDMI] commit c308a1a50263b01777e5f6963e5c944eebcae61f
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 5 22:52:01 2019 +0930
 
     make $D07B effective for limiting number of char rows displayed
 
-commit 76496406e58668fa00cc6b9781c22c384803c6f8
+[HDMI] commit 76496406e58668fa00cc6b9781c22c384803c6f8
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 5 22:47:52 2019 +0930
 
@@ -970,7 +970,7 @@ Date:   Fri Jul 5 22:16:33 2019 +0930
 
     count /EXROM and /GAME transitions also
 
-commit 01994698ca6ecf6d495c43a1f978dedbb4820c11
+[HDMI] commit 01994698ca6ecf6d495c43a1f978dedbb4820c11
 Author: Paul Gardner-Stephen <paul@servalproject.org>
 Date:   Fri Jul 5 22:01:48 2019 +0930
 
