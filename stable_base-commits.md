@@ -574,7 +574,7 @@ Date:   Fri Sep 20 20:21:07 2019 +0930
 
     try to fix n4ddr board keyboard problem
 
-**commit 301bf74d6d5be17f426cebcba0422d6baee3e4ed**
+**[stable] commit 301bf74d6d5be17f426cebcba0422d6baee3e4ed**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Fri Sep 20 16:16:41 2019 +0930**
 
@@ -712,13 +712,13 @@ Date:   Fri Aug 16 06:42:41 2019 +0930
 
     remove duplicated initialisation
 
-**commit ba578f2ff430c68fc792305ffcca68d63850b058**
+**[stable] commit ba578f2ff430c68fc792305ffcca68d63850b058**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Fri Aug 2 06:19:22 2019 +0930**
 
     **add missing generic values for target selection**
 
-**commit 6bf8f09d291e8d685b6d5d282ff6db4344a8bac3**
+**[stable] commit 6bf8f09d291e8d685b6d5d282ff6db4344a8bac3**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Fri Aug 2 05:18:07 2019 +0930**
 
@@ -730,13 +730,13 @@ Date:   Thu Aug 1 07:31:25 2019 +0930
 
     Fix issues #94 and #95
 
-**commit 9869fea227c89380d4789de8ec7e4b1ce729665d**
+**[stable] commit 9869fea227c89380d4789de8ec7e4b1ce729665d**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Wed Jul 31 09:13:10 2019 +0930**
 
     **include module for target enum**
 
-**commit bd0829e558daf51d707bf9f23c0f9e8b61db47af**
+**[stable] commit bd0829e558daf51d707bf9f23c0f9e8b61db47af**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Sat Jul 13 21:08:39 2019 +0930**
 
@@ -748,7 +748,7 @@ Date:   Sat Jul 13 21:08:31 2019 +0930
 
     a little more work on GIF parser
 
-**commit a8a9116a83500841be3ab6417d5c3a6bd82eed46**
+**[stable] commit a8a9116a83500841be3ab6417d5c3a6bd82eed46**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Sat Jul 13 20:25:03 2019 +0930**
 
@@ -760,31 +760,31 @@ Date:   Sat Jul 13 20:23:35 2019 +0930
 
     add missing hyperram component to megaphoner1 target
 
-**commit a02268a71de115aca2b5406cc7fb570396fa0df3**
+**[stable] commit a02268a71de115aca2b5406cc7fb570396fa0df3**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Fri Jul 12 17:04:48 2019 +0930**
 
     **add missing hyperram signals for megaphonee target**
 
-**commit af77838db1a887902e86135cd0231d4473b100f8**
+**[stable] commit af77838db1a887902e86135cd0231d4473b100f8**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Fri Jul 12 16:24:22 2019 +0930**
 
     **add reset line to hyperram interface in megaphone r1 target**
 
-**commit 7f6a0a1227678bec68c429b5d72f703dd1179c4d**
+**[stable] commit 7f6a0a1227678bec68c429b5d72f703dd1179c4d**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Fri Jul 12 15:50:51 2019 +0930**
 
     **and lack of CS1 for hyperram...**
 
-**commit 99e30686d65a64aa785c08f6407a584984cb6b99**
+**[stable] commit 99e30686d65a64aa785c08f6407a584984cb6b99**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Fri Jul 12 15:49:17 2019 +0930**
 
     **fix hyperram lack of negative clock**
 
-**commit 6913ebee6b50e8b7b510c3531be2da413169a46f**
+**[stable] commit 6913ebee6b50e8b7b510c3531be2da413169a46f**
 **Author: Paul Gardner-Stephen <paul@servalproject.org>**
 **Date:   Fri Jul 12 15:46:12 2019 +0930**
 
