@@ -4,7 +4,7 @@ Following development areas has been identified and tagged to the commits:
 
 [stable] commits integrated to become part of stable_base branch, include lot of ethernet related changes
 
-[HDMI] Major video rework to enable HDMI output
+[HDMI] Major video rework to enable HDMI output #114
 
 [BREAKPOINT] fix/improve CPU breakpoints
 
